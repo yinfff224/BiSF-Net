@@ -11,10 +11,7 @@
 
 </div>
 
-## News
 
-- **2026-11-30**: Training / testing code and pretrained-model instructions released.
-- **2026-11**: Paper submitted to *Ocean Engineering* (first-round revision completed).
 
 ## Overview
 
